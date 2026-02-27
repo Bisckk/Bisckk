@@ -9,7 +9,7 @@
 
 ### 🚀 Sobre mí
 
-**Soy desarrollador FullStack** con +3 años de experiencia y formación en diseño web y desarrollo de software.  
+**Soy desarrollador Frontend** con +3 años de experiencia y formación en diseño web y desarrollo de software.  
 Dominio de tecnologías diversas → participación exitosa en proyectos personales y empresariales.  
 
 Mentalidad creativa + alta capacidad de resolución de problemas → soluciones efectivas.  
